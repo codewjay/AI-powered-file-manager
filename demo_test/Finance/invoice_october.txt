@@ -1,0 +1,5 @@
+INVOICE #1023
+Date: 2023-10-27
+Amount: $150.00
+Tax: $15.00
+Total Payment Due immediately.

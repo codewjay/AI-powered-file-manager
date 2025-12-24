@@ -1,0 +1,2 @@
+This is an invoice for the payment of $500.
+Please process the tax and salary.
